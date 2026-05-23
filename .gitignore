@@ -1,0 +1,116 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# MIMIC-IV DATA
+# =========================
+data/raw/
+data/processed/
+data/interim/
+data/external/
+
+# Data formats
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.gz
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+
+# =========================
+# Outputs
+# =========================
+outputs/
+results/
+reports/
+figures/
+tables/
+
+# =========================
+# Models
+# =========================
+models/
+
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.keras
+*.onnx
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+
+# =========================
+# Documents
+# =========================
+*.docx
+*.pdf
+*.pptx
+
+# =========================
+# Secrets / Credentials
+# =========================
+credentials/
+secrets/
+*.key
+*.pem

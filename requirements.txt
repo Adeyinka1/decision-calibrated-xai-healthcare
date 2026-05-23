@@ -1,0 +1,35 @@
+# Core Scientific Computing
+numpy
+scipy
+pandas
+
+# Machine Learning
+scikit-learn==1.8.0
+xgboost==3.2.0
+
+# Explainable AI
+shap==0.51.0
+slicer==0.0.8
+
+# Data Engineering
+pyarrow==23.0.0
+
+# Utilities
+tqdm==4.67.3
+python-dateutil==2.9.0.post0
+typing_extensions==4.15.0
+threadpoolctl==3.6.0
+six==1.17.0
+tzdata==2025.3
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Notebook Environment
+jupyter
+ipykernel
+
+# Database
+duckdb
