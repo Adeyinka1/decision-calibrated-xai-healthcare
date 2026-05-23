@@ -66,7 +66,7 @@ Users must complete the required training and data use agreement before accessin
 ## Repository Structure
 
 ```text
-dc-xai-clinical-reliability/
+decision-calibrated-xai/
 │
 ├── README.md
 ├── .gitignore
@@ -222,9 +222,9 @@ Install dependencies:
 
 Train models:
     
-    python src/model_logistic.py
-    python src/model_xgboost.py
-    python src/model_mlp.py
+    python src/train_logistic.py
+    python src/train_xgboost.py
+    python src/train_mlp.py
 
 Run reliability analysis:
     
@@ -236,7 +236,7 @@ Generate comparison tables:
 
 Generate figures:
 
-    python src/visualisations.py
+    python src/model_discovery_visuals.py
 
 ## Important Data Notice
 
